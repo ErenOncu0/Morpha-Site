@@ -1,13 +1,18 @@
-# Morpha — Tanıtım Sitesi
+# Morpha — Tanıtım Sitesi ve Sürümler
 
-Bu klasör Morpha'nın herkese açık tanıtım sitesini içerir ve GitHub Pages üzerinden yayımlanır:
+Morpha Android uygulamasının herkese açık tanıtım sitesi ve APK sürüm deposu.
 
-**https://erenoncu0.github.io/Morpha-Site/**
+- **Site:** https://erenoncu0.github.io/Morpha-Site/
+- **Son APK:** https://github.com/ErenOncu0/Morpha-Site/releases/latest/download/app-debug.apk
+- **Sürümler:** https://github.com/ErenOncu0/Morpha-Site/releases
+- **Kaynak kodu:** `ErenOncu0/Morpha` (özel depo)
 
-- `index.html` — tek dosyalık, mobil uyumlu tanıtım sayfası (CSS ve JS satır içinde)
-- `img/` — uygulama logosu ve gerçek uygulama ekran görüntüleri
+## İçerik
+
+- `index.html` — tek dosyalık, mobil uyumlu tanıtım sayfası (CSS ve JS satır içinde, harici bağımlılık yok)
+- `img/` — uygulama logosu ve Morpha 1.0'dan alınmış gerçek ekran görüntüleri
 - `.nojekyll` — GitHub Pages'in Jekyll işlemesini devre dışı bırakır
 
-Site içeriği `ErenOncu0/Morpha-Site` deposuna birebir kopyalanır; APK ise
-`Morpha-Site/releases/latest` adresinden indirilir. Kaynak kod `ErenOncu0/Morpha`
-özel deposunda tutulur.
+Site, `main` dalının kök dizininden GitHub Pages (legacy) ile yayımlanır. Kaynak depodaki
+`docs/` klasörünün içeriği bu depoyla eşlenir. Kurgusal örnek belgelerle hazırlanan ekran
+görüntüleri tanıtım amaçlıdır.
