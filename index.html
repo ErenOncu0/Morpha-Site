@@ -186,6 +186,12 @@
   .shot figcaption b{display:flex;align-items:center;gap:8px;font-size:15.5px;font-weight:800;color:var(--ink);margin-bottom:3px}
   .shot figcaption b .num{font-size:11px;font-weight:800;color:var(--sage);background:var(--lime-soft);border-radius:999px;padding:2px 8px;letter-spacing:.04em}
   .shot figcaption span{display:block;font-size:13.5px;color:var(--muted);line-height:1.5}
+  .shot .cap-tr{display:block;font-size:13.5px;color:var(--muted);line-height:1.5}
+  .shot .cap-en{display:flex;gap:8px;align-items:flex-start;font-size:12.5px;color:#6B8078;line-height:1.5;margin-top:7px;padding-top:7px;border-top:1px dashed #E1ECE6}
+  .en-tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.08em;color:var(--sage);background:var(--lime-soft);border:1px solid #cbe2d4;border-radius:6px;padding:1px 6px;flex:none;line-height:1.6}
+  .feature .feat-en{margin-top:8px;padding-top:8px;border-top:1px dashed #E1ECE6;font-size:12.5px;color:#6B8078;line-height:1.5}
+  .section-head .head-en{display:block;margin-top:8px;font-size:14px;color:#6B8078}
+  .section-head .head-en .en-tag{margin-right:6px}
   .shots-note{margin-top:22px;font-size:13px;color:var(--muted);text-align:center}
 
   /* ---------- İndir ---------- */
@@ -422,16 +428,19 @@
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8.5 7h7M8.5 11h5"/></svg></div>
           <h3>Akıcı PDF okuyucu</h3>
           <p>Sayfalar arasında hızlı geçiş, çift dokunma ve iki parmakla yakınlaştırma, kaldığınız sayfayı hatırlama ve otomatik kaydırma.</p>
+          <p class="feat-en">EN · Smooth PDF reader with fast page turning, double-tap and pinch zoom, last-page memory and auto-scroll.</p>
         </article>
         <article class="feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M8.5 11h5"/></svg></div>
           <h3>Belge içinde arama</h3>
           <p>Tüm belgede metin arama; eşleşmeleri sayfa üzerinde vurgulayın, sonuç listesinde ileri geri gezinin.</p>
+          <p class="feat-en">EN · Search the whole document, highlight matches on the page and step through results.</p>
         </article>
         <article class="feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
           <h3>Klasörler ve kitaplık</h3>
           <p>Cihazınızdaki PDF'leri klasör klasör gezin. Izgara veya liste görünümü, anlık arama ve çoklu seçimle toplu işlem.</p>
+          <p class="feat-en">EN · Browse PDFs folder by folder with grid/list views, instant search and multi-select batch actions.</p>
         </article>
         <article class="feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M7 21h10"/><path d="m5 7 4-4M19 7l-4-4"/></svg></div>
@@ -535,31 +544,32 @@
         <span class="kicker">Ekranlar</span>
         <h2 id="ekranlar-title">Gerçek uygulama, gerçek ekranlar</h2>
         <p>Aşağıdaki görüntüler Morpha 1.0'ın gerçek ekranlarından alınmıştır. Belgeler tanıtım için hazırlanmış kurgusal örneklerdir.</p>
+        <span class="head-en"><span class="en-tag">EN</span> Real screenshots from the Morpha 1.0 book, library and reader interface — with English descriptions for every screen.</span>
       </div>
       <div class="shots">
         <figure class="shot reveal">
           <div class="frame"><img src="img/ana-sayfa.png" width="1080" height="2400" loading="lazy" alt="Morpha Ana Sayfa ekranı: arama kutusu, belge biçimleri ve son açılan belgeler"></div>
-          <figcaption><b><span class="num">01</span> Ana Sayfa</b><span>Son açılan belgeler, tüm belgelerde arama ve hızlı belge biçimleri.</span></figcaption>
+          <figcaption><b><span class="num">01</span> Ana Sayfa</b><span class="cap-tr">Son açılan belgeler, tüm belgelerde arama ve hızlı belge biçimleri.</span><span class="cap-en"><span class="en-tag">EN</span> Home — Recent documents, full-library search and quick format shortcuts in a clean book-library view.</span></figcaption>
         </figure>
         <figure class="shot reveal">
           <div class="frame"><img src="img/klasorler.png" width="1080" height="2400" loading="lazy" alt="Morpha Klasörler ekranı: PDF kartları ızgara görünümünde"></div>
-          <figcaption><b><span class="num">02</span> Klasörler</b><span>Cihazdaki tüm PDF'ler kapak görselleriyle; ızgara ve liste görünümü.</span></figcaption>
+          <figcaption><b><span class="num">02</span> Klasörler</b><span class="cap-tr">Cihazdaki tüm PDF'ler kapak görselleriyle; ızgara ve liste görünümü.</span><span class="cap-en"><span class="en-tag">EN</span> Folders &amp; Library — Every PDF on the device with cover thumbnails, grid and list views, and multi-select actions.</span></figcaption>
         </figure>
         <figure class="shot reveal">
           <div class="frame"><img src="img/araclar.png" width="1080" height="2400" loading="lazy" alt="Morpha Araçlar ekranı: Belge Tara, PDF Birleştir, PDF Böl, Sayfaları Döndür"></div>
-          <figcaption><b><span class="num">03</span> Araçlar</b><span>Düzenleme, içerik ve dönüştürme araçları tek listede.</span></figcaption>
+          <figcaption><b><span class="num">03</span> Araçlar</b><span class="cap-tr">Düzenleme, içerik ve dönüştürme araçları tek listede.</span><span class="cap-en"><span class="en-tag">EN</span> Tools — Editing, content and conversion tools in one simple list.</span></figcaption>
         </figure>
         <figure class="shot reveal">
           <div class="frame"><img src="img/donustur.png" width="1080" height="2400" loading="lazy" alt="Morpha Dönüştür ekranı: PDF'yi Word, Excel, CSV, düz metin, web sayfası, JPG ve PNG'ye dönüştürme seçenekleri"></div>
-          <figcaption><b><span class="num">04</span> Dönüştür</b><span>PDF'yi Word, Excel, CSV, HTML, metin veya görsele dönüştürün.</span></figcaption>
+          <figcaption><b><span class="num">04</span> Dönüştür</b><span class="cap-tr">PDF'yi Word, Excel, CSV, HTML, metin veya görsele dönüştürün.</span><span class="cap-en"><span class="en-tag">EN</span> Convert — Turn PDFs into Word, Excel, CSV, HTML, plain text or images.</span></figcaption>
         </figure>
         <figure class="shot reveal">
           <div class="frame"><img src="img/belge-tara.png" width="1080" height="2400" loading="lazy" alt="Morpha Belge Tara (OCR) ekranı: Fotoğraf Çek ve Galeriden Seç seçenekleri"></div>
-          <figcaption><b><span class="num">05</span> Belge Tara (OCR)</b><span>Kamerayla tarayın ya da galeriden seçin; PDF, Word, Excel veya TXT kaydedin.</span></figcaption>
+          <figcaption><b><span class="num">05</span> Belge Tara (OCR)</b><span class="cap-tr">Kamerayla tarayın ya da galeriden seçin; PDF, Word, Excel veya TXT kaydedin.</span><span class="cap-en"><span class="en-tag">EN</span> Scan Document (OCR) — Scan with the camera or pick from the gallery and save as PDF, Word, Excel or TXT.</span></figcaption>
         </figure>
         <figure class="shot reveal">
           <div class="frame"><img src="img/okuyucu.png" width="1080" height="2400" loading="lazy" alt="Morpha okuyucu ekranı: Proje Planı 2026 belgesinin kapak sayfası, üst çubukta belge adı ve arama simgesi, altta 1 / 3 sayfa göstergesi"></div>
-          <figcaption><b><span class="num">06</span> Okuyucu</b><span>Sayfa görünümü, sayfa göstergesi (1 / 3), başlık çubuğu ve hızlı arama.</span></figcaption>
+          <figcaption><b><span class="num">06</span> Okuyucu</b><span class="cap-tr">Sayfa görünümü, sayfa göstergesi (1 / 3), başlık çubuğu ve hızlı arama.</span><span class="cap-en"><span class="en-tag">EN</span> Reader — Focused book page view with page indicator (1 / 3), document header and quick search.</span></figcaption>
         </figure>
       </div>
       <p class="shots-note">Ekran görüntüleri Android 17 (API 37) emülatöründe, uygulamanın 1.0 sürümünden alınmıştır.</p>
