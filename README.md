@@ -1,21 +1,21 @@
-# Morpha — Tanıtım Sitesi ve Sürümler
+<div align="right">
+  <a href="https://erenoncu0.github.io/Morpha-Site/"><b>Website</b></a>
+</div>
 
-Morpha Android uygulamasının herkese açık tanıtım sitesi ve APK sürüm deposu.
+# Morpha Website
 
-- **Site:** https://erenoncu0.github.io/Morpha-Site/
-- **Son APK:** https://github.com/ErenOncu0/Morpha-Site/releases/latest/download/app-debug.apk
-- **Sürümler:** https://github.com/ErenOncu0/Morpha-Site/releases
-- **Kaynak kodu:** `ErenOncu0/Morpha` (özel depo)
+Promotional website and APK release repository for **Morpha**, an Android PDF reader, editor, converter and document scanner.
 
-## İçerik
+## Contents
 
-- `index.html` — tek dosyalık, mobil uyumlu tanıtım sayfası (CSS ve JS satır içinde, harici bağımlılık yok)
-- `img/` — uygulama logosu ve Morpha 1.0'dan alınmış gerçek ekran görüntüleri
-- `.nojekyll` — GitHub Pages'in Jekyll işlemesini devre dışı bırakır
+- `index.html` — self-contained responsive promotional page (inline CSS and JS)
+- `img/` — app logo and real screenshots from Morpha 1.0
+- `.nojekyll` — disables Jekyll processing on GitHub Pages
 
-Ekranlar bölümündeki kitap/okuyucu arayüzü açıklamalarında ve ilgili özellik kartlarında
-Türkçenin altında İngilizce (`EN`) karşılıkları da yer alır.
+## Links
 
-Site, `main` dalının kök dizininden GitHub Pages (legacy) ile yayımlanır. Kaynak depodaki
-`docs/` klasörünün içeriği bu depoyla eşlenir. Kurgusal örnek belgelerle hazırlanan ekran
-görüntüleri tanıtım amaçlıdır.
+- **Latest APK:** https://github.com/ErenOncu0/Morpha-Site/releases/latest/download/app-debug.apk
+- **Releases:** https://github.com/ErenOncu0/Morpha-Site/releases
+- **App source:** https://github.com/ErenOncu0/Morpha (private repository)
+
+The site is published from the `main` branch with GitHub Pages (root folder). Sample documents shown in the screenshots are fictional demo data.
