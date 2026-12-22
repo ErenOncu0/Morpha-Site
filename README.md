@@ -9,7 +9,7 @@ Promotional website and APK release repository for **Morpha**, an Android PDF re
 ## Contents
 
 - `index.html` — self-contained responsive promotional page (inline CSS and JS)
-- `img/` — app logo and real screenshots from Morpha 1.0
+- `img/` — app logo and real screenshots from Morpha 1.1
 - `.nojekyll` — disables Jekyll processing on GitHub Pages
 
 ## Links
