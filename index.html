@@ -1,19 +1,19 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Morpha — PDF Okuyucu, Düzenleyici ve Belge Tarama</title>
-<meta name="description" content="Morpha; PDF okuma, düzenleme, dönüştürme, belge tarama (OCR) ve klasör yönetimini tek bir sade Android uygulamasında birleştirir. Reklamsız, ücretsiz ve Türkçe.">
+<title>Morpha — PDF Reader, Editor and Document Scanner</title>
+<meta name="description" content="Morpha brings PDF reading, editing, conversion, OCR document scanning and file management together in one clean Android app. Free, ad-free and privacy-friendly.">
 <meta name="theme-color" content="#07362B">
 <meta name="color-scheme" content="light">
 <link rel="icon" type="image/png" href="img/logo.png">
 <link rel="apple-touch-icon" href="img/logo.png">
 <meta property="og:type" content="website">
-<meta property="og:locale" content="tr_TR">
+<meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Morpha">
-<meta property="og:title" content="Morpha — Belgeleriniz, tek dokunuş uzağınızda">
-<meta property="og:description" content="PDF okuyucu, düzenleyici, dönüştürücü ve belge tarayıcı tek Android uygulamasında. Reklamsız, ücretsiz, Türkçe.">
+<meta property="og:title" content="Morpha — Your documents, one tap away">
+<meta property="og:description" content="PDF reader, editor, converter and document scanner in one Android app. Free, ad-free and privacy-friendly.">
 <meta property="og:url" content="https://erenoncu0.github.io/Morpha-Site/">
 <meta property="og:image" content="https://erenoncu0.github.io/Morpha-Site/img/ana-sayfa.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -54,7 +54,7 @@
   .skip:focus{left:0}
   :focus-visible{outline:3px solid var(--sage-bright);outline-offset:3px;border-radius:8px}
 
-  /* ---------- Butonlar ---------- */
+  /* ---------- Buttons ---------- */
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:700;font-size:15px;line-height:1;padding:15px 24px;border-radius:14px;border:1px solid transparent;transition:transform .16s ease,box-shadow .16s ease,background .16s ease,border-color .16s ease;white-space:nowrap;cursor:pointer}
   .btn svg{width:18px;height:18px;flex:none}
   .btn-primary{background:var(--forest);color:#fff;box-shadow:0 12px 24px -10px rgba(7,54,43,.55)}
@@ -67,7 +67,7 @@
   .btn-outline-light:hover{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
   .btn-sm{padding:11px 17px;font-size:14px;border-radius:12px}
 
-  /* ---------- Başlık ---------- */
+  /* ---------- Header ---------- */
   .site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .2s ease,box-shadow .2s ease}
   .site-header.scrolled{border-bottom-color:var(--line);box-shadow:0 6px 24px -18px rgba(7,54,43,.35)}
   .header-inner{display:flex;align-items:center;gap:18px;height:72px}
@@ -123,7 +123,7 @@
   @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
-  /* ---------- İstatistik şeridi ---------- */
+  /* ---------- Stats strip ---------- */
   .stats{background:var(--mist);padding:0 0 58px}
   .stats-card{background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow-sm);display:grid;grid-template-columns:repeat(4,1fr);overflow:hidden}
   .stat{padding:24px 26px;border-left:1px solid var(--line)}
@@ -131,7 +131,7 @@
   .stat b{display:block;font-size:clamp(1.45rem,2.4vw,1.9rem);font-weight:800;letter-spacing:-.02em;color:var(--forest);line-height:1.15}
   .stat span{display:block;font-size:13.5px;color:var(--muted);margin-top:4px;font-weight:600}
 
-  /* ---------- Bölüm başlıkları ---------- */
+  /* ---------- Section headings ---------- */
   .section{padding:88px 0}
   .kicker{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);margin-bottom:14px}
   .kicker::before{content:"";width:22px;height:2px;border-radius:2px;background:var(--sage)}
@@ -142,7 +142,7 @@
   .section-head.center .kicker::before{display:none}
   .section-head p{color:var(--muted);font-size:17px}
 
-  /* ---------- Özellikler ---------- */
+  /* ---------- Features ---------- */
   .features{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
   .feature{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px 22px 22px;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
   .feature:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:#c8dcd3}
@@ -152,7 +152,7 @@
   .feature p{color:var(--muted);font-size:14.5px;line-height:1.6}
   .feature.alt .ico{background:#FFF4CF;color:#7A5A00}
 
-  /* ---------- Araçlar (koyu bölüm) ---------- */
+  /* ---------- Tools (dark section) ---------- */
   .tools-section{background:
       radial-gradient(720px 420px at 92% 0%, rgba(20,154,120,.28), transparent 60%),
       radial-gradient(600px 360px at 0% 100%, rgba(252,229,152,.12), transparent 60%),
@@ -175,7 +175,7 @@
   .tool-list li svg{width:15px;height:15px;color:var(--cream);flex:none;margin-top:4px}
   .tool-note{margin-top:16px;font-size:13px;color:#9FB8AF;line-height:1.55}
 
-  /* ---------- Ekranlar ---------- */
+  /* ---------- Screens ---------- */
   .screens-section{background:var(--mist)}
   .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   .shot{background:#fff;border:1px solid var(--line);border-radius:24px;padding:14px 14px 18px;transition:transform .18s ease,box-shadow .18s ease}
@@ -194,7 +194,7 @@
   .section-head .head-en .en-tag{margin-right:6px}
   .shots-note{margin-top:22px;font-size:13px;color:var(--muted);text-align:center}
 
-  /* ---------- İndir ---------- */
+  /* ---------- Download ---------- */
   .download-section{background:linear-gradient(180deg,var(--mist) 0%,#fff 100%)}
   .download-card{position:relative;overflow:hidden;border-radius:32px;background:
       radial-gradient(600px 360px at 88% -10%, rgba(20,154,120,.45), transparent 60%),
@@ -231,7 +231,7 @@
   .note-box{border-radius:16px;padding:14px 16px;font-size:13.5px;line-height:1.55;border:1px solid #EFE2B0;background:#FFF9E8;color:#66531A}
   .note-box.info{border-color:#CBE2D4;background:var(--lime-soft);color:#214A3C}
 
-  /* ---------- Geliştirme / GitHub ---------- */
+  /* ---------- Development / GitHub ---------- */
   .dev-section{background:#fff}
   .dev-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
   .code-card{background:#071F19;border-radius:24px;padding:24px 24px 22px;color:#D8E9E1;box-shadow:var(--shadow-md);overflow:hidden}
@@ -272,7 +272,7 @@
   .footer-col a:hover{color:#fff}
   .footer-bottom{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;padding-top:22px;font-size:13px}
 
-  /* ---------- Duyarlılık ---------- */
+  /* ---------- Responsive ---------- */
   @media (max-width:1040px){
     .features{grid-template-columns:repeat(2,1fr)}
     .shots{grid-template-columns:repeat(2,1fr)}
@@ -330,33 +330,33 @@
     .features{grid-template-columns:1fr}
   }
 
-  /* Görünürlük animasyonu */
+  /* Reveal animation */
   .reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
   .reveal.in{opacity:1;transform:none}
   @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body id="top">
-<a class="skip" href="#main">İçeriğe geç</a>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header" id="header">
   <div class="container header-inner">
-    <a class="brand" href="#top" aria-label="Morpha — ana sayfa">
-      <img src="img/logo.png" alt="Morpha logosu" width="40" height="40">
-      <span class="brand-text">Morpha<small>Belge okuyucu</small></span>
+    <a class="brand" href="#top" aria-label="Morpha — home">
+      <img src="img/logo.png" alt="Morpha logo" width="40" height="40">
+      <span class="brand-text">Morpha<small>Document reader</small></span>
     </a>
-    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Menüyü aç"><span></span></button>
-    <nav class="nav" id="nav" aria-label="Ana menü">
-      <a href="#ozellikler">Özellikler</a>
-      <a href="#araclar">Araçlar</a>
-      <a href="#ekranlar">Ekranlar</a>
-      <a href="#indir">Kurulum</a>
-      <a href="#gelistirme">Geliştirme</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#tools">Tools</a>
+      <a href="#screens">Screenshots</a>
+      <a href="#download">Download</a>
+      <a href="#development">Development</a>
       <a class="nav-gh" href="https://github.com/ErenOncu0/Morpha-Site" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.12-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.14-.71.18-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.13 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.49 3.14-1.18 3.14-1.18.63 1.59.24 2.76.12 3.05.73.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.16.78 2.14 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
         GitHub
       </a>
-      <a class="btn btn-primary btn-sm" href="https://github.com/ErenOncu0/Morpha-Site/releases/latest/download/app-debug.apk">APK İndir</a>
+      <a class="btn btn-primary btn-sm" href="https://github.com/ErenOncu0/Morpha-Site/releases/latest/download/app-debug.apk">Download APK</a>
     </nav>
   </div>
 </header>
@@ -367,291 +367,299 @@
   <section class="hero" aria-labelledby="hero-title">
     <div class="container hero-grid">
       <div>
-        <span class="eyebrow"><span class="dot"></span> Sürüm 1.1 · Android 8.0 ve üzeri</span>
-        <h1 id="hero-title">Belgeleriniz,<br><span class="hl">tek dokunuş</span> uzağınızda.</h1>
-        <p class="lede">Morpha; PDF okuma, düzenleme, dönüştürme ve belge taramayı <strong>tek bir sade Android uygulamasında</strong> birleştirir. Reklamsız, ücretsiz ve Türkçe.</p>
+        <span class="eyebrow"><span class="dot"></span> Version 1.2 · Android 8.0 and above</span>
+        <h1 id="hero-title">Your documents,<br><span class="hl">one tap</span> away.</h1>
+        <p class="lede">Morpha brings PDF reading, editing, conversion and document scanning together in <strong>one clean Android app</strong>. Free, ad-free and designed for privacy.</p>
         <div class="cta-row">
           <a class="btn btn-primary" href="https://github.com/ErenOncu0/Morpha-Site/releases/latest/download/app-debug.apk">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>
-            APK İndir
+            Download APK
           </a>
-          <a class="btn btn-ghost" href="#ekranlar">
+          <a class="btn btn-ghost" href="#screens">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M11 18.5h2"/></svg>
-            Ekranları Gör
+            View Screenshots
           </a>
         </div>
         <ul class="checks">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Reklamsız</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Cihazda işlem</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Çevrimdışı araçlar</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Ücretsiz</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> No ads</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> On-device processing</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Offline tools</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Free</li>
         </ul>
       </div>
       <div class="hero-visual">
         <div class="float-card float-a" aria-hidden="true">
           <span class="fc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h5"/><path d="M9 13h6M9 17h4"/></svg></span>
-          <span>12+ belge aracı<small>Tek uygulamada</small></span>
+          <span>12+ document tools<small>All in one app</small></span>
         </div>
         <div class="float-card float-b" aria-hidden="true">
           <span class="fc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><rect x="8" y="8" width="8" height="8" rx="1.5"/></svg></span>
-          <span>Belge Tara (OCR)<small>Fotoğraftan PDF, Word, Excel</small></span>
+          <span>Scan Document (OCR)<small>Photo to PDF, Word, Excel</small></span>
         </div>
         <div class="phone">
-          <img src="img/ana-sayfa.png" width="1080" height="2400" alt="Morpha ana ekranı: son açılan belgeler, arama kutusu ve belge biçimleri" fetchpriority="high">
+          <img src="img/ana-sayfa.png" width="1080" height="2400" alt="Morpha home screen with search box, document format shortcuts and recently opened documents" fetchpriority="high">
         </div>
       </div>
     </div>
   </section>
 
-  <!-- İSTATİSTİK -->
-  <div class="stats" aria-label="Morpha sayılarla">
+  <!-- STATS -->
+  <div class="stats" aria-label="Morpha in numbers">
     <div class="container">
       <div class="stats-card">
-        <div class="stat"><b>12+</b><span>Belge düzenleme ve dönüştürme aracı</span></div>
-        <div class="stat"><b>4 tema</b><span>Sistem, açık, koyu ve siyah görünüm</span></div>
-        <div class="stat"><b>%100</b><span>PDF işlemleri cihazın kendi işlemcisinde</span></div>
-        <div class="stat"><b>0</b><span>Reklam, analitik ve takip SDK'sı</span></div>
+        <div class="stat"><b>12+</b><span>Document editing and conversion tools</span></div>
+        <div class="stat"><b>4 themes</b><span>System, light, dark and black appearance</span></div>
+        <div class="stat"><b>100%</b><span>PDF operations processed on your device</span></div>
+        <div class="stat"><b>0</b><span>Ads, analytics and tracking SDKs</span></div>
       </div>
     </div>
   </div>
 
-  <!-- ÖZELLİKLER -->
-  <section class="section" id="ozellikler" aria-labelledby="ozellikler-title">
+  <!-- FEATURES -->
+  <section class="section" id="features" aria-labelledby="features-title">
     <div class="container">
       <div class="section-head reveal">
-        <span class="kicker">Özellikler</span>
-        <h2 id="ozellikler-title">Okumaktan düzenlemeye, tek uygulama</h2>
-        <p>Morpha, günlük belge işlerinizi tek bir sade arayüzde toplar. Her araç kendi işini iyi yapar; gereksiz adımlar ve dikkat dağıtan ögeler yoktur.</p>
+        <span class="kicker">Features</span>
+        <h2 id="features-title">From reading to editing, in one app</h2>
+        <p>Morpha brings your everyday document work into one clean interface. Every tool does its job well, without unnecessary steps or distractions.</p>
       </div>
       <div class="features">
         <article class="feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8.5 7h7M8.5 11h5"/></svg></div>
-          <h3>Akıcı PDF okuyucu</h3>
-          <p>Sayfalar arasında hızlı geçiş, çift dokunma ve iki parmakla yakınlaştırma, kaldığınız sayfayı hatırlama ve otomatik kaydırma.</p>
-          <p class="feat-en">EN · Smooth PDF reader with fast page turning, double-tap and pinch zoom, last-page memory and auto-scroll.</p>
+          <h3>Smooth PDF reader</h3>
+          <p>Fast page turning, double-tap and pinch zoom, page fit, last-page memory, bookmarks and auto-scroll, with printing and sharing.</p>
         </article>
         <article class="feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M8.5 11h5"/></svg></div>
-          <h3>Belge içinde arama</h3>
-          <p>Tüm belgede metin arama; eşleşmeleri sayfa üzerinde vurgulayın, sonuç listesinde ileri geri gezinin.</p>
-          <p class="feat-en">EN · Search the whole document, highlight matches on the page and step through results.</p>
+          <h3>In-document search</h3>
+          <p>Search text across the whole document, highlight matches on the page and step through results one by one.</p>
         </article>
         <article class="feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
-          <h3>Klasörler ve kitaplık</h3>
-          <p>Cihazınızdaki PDF'leri klasör klasör gezin. Izgara veya liste görünümü, anlık arama ve çoklu seçimle toplu işlem.</p>
-          <p class="feat-en">EN · Browse PDFs folder by folder with grid/list views, instant search and multi-select batch actions.</p>
+          <h3>Folders and library</h3>
+          <p>Browse PDF, Word, PowerPoint, TXT and other selected formats folder by folder. Filter by type, switch between grid and list views, search instantly and batch-manage files with multi-select.</p>
         </article>
         <article class="feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M7 21h10"/><path d="m5 7 4-4M19 7l-4-4"/></svg></div>
-          <h3>Düzenleme araçları</h3>
-          <p>Birleştirin, bölün, döndürün, sayfa silin veya sayfaları sıralayın. Filigran ve sayfa numarası ekleyin.</p>
+          <h3>Editing tools</h3>
+          <p>Merge files, split every page or selected pages, rotate, remove or reorder pages, and add watermarks or page numbers.</p>
         </article>
         <article class="feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h13l-3-3M20 16H7l3 3"/><rect x="3" y="3" width="18" height="18" rx="4" opacity=".0"/></svg></div>
-          <h3>Belge dönüştürme</h3>
-          <p>PDF'yi Word, Excel, CSV, HTML, TXT veya görsele çevirin; Word belgeleri, metinler ve görselleri PDF'e dönüştürün.</p>
+          <h3>Document conversion</h3>
+          <p>Convert PDFs to Word, Excel, CSV, HTML, plain text or images, and turn Word documents, text and images into PDF. Compress photos before sharing.</p>
         </article>
         <article class="feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><path d="M9 12h6M12 9v6"/></svg></div>
-          <h3>Belge Tara (OCR)</h3>
-          <p>Kamerayla tarayın veya galeriden seçin. Metin tanınır, yazım için otomatik düzeltilir; PDF, Word, Excel ya da TXT olarak kaydedin.</p>
+          <h3>Scan Document (OCR)</h3>
+          <p>Scan with the camera or pick PDFs and photos from your device. Recognise text, keep multi-column layouts in order, edit the result and save as PDF, Word, Excel or TXT.</p>
         </article>
         <article class="feature reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2"/><path d="m4 18 5-4 3.5 2.5L16 13l4 4"/></svg></div>
-          <h3>Fotoğraf küçültme</h3>
-          <p>JPG, PNG ve WebP fotoğrafları istediğiniz kalitede küçültün; tahmini dosya boyutunu işlemden önce görün.</p>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"/><path d="m16 15 3 3 3-3"/></svg></div>
+          <h3>Saved files</h3>
+          <p>Find recent outputs from splitting, conversion and OCR in one place, grouped by format, and jump back to them or remove them from the list.</p>
         </article>
         <article class="feature alt reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 7.9 7.5 9.5 4.4-1.6 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg></div>
-          <h3>Gizlilik ve kişiselleştirme</h3>
-          <p>Reklam ve takip yok. Açık, koyu ve siyah temalar; okuma arka planı, parlaklık ve yönlendirme tercihleri sizin kontrolünüzde.</p>
+          <h3>Privacy and personalisation</h3>
+          <p>No ads or tracking. Documents are processed on-device. Choose light, dark or black themes, reading background, brightness and orientation preferences.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ARAÇLAR -->
-  <section class="section tools-section" id="araclar" aria-labelledby="araclar-title">
+  <!-- TOOLS -->
+  <section class="section tools-section" id="tools" aria-labelledby="tools-title">
     <div class="container">
       <div class="section-head reveal">
-        <span class="kicker">Araçlar</span>
-        <h2 id="araclar-title">Belgeleriniz üzerinde tam kontrol</h2>
-        <p>Düzenleme, içerik ve dönüştürme araçlarının tamamı tek listede. Tüm işlemler cihazınızda, seçtiğiniz klasöre kaydedilir.</p>
+        <span class="kicker">Tools</span>
+        <h2 id="tools-title">Full control over your documents</h2>
+        <p>Editing, content and conversion tools in one list. Everything runs on your device and is saved to your chosen folder.</p>
       </div>
       <div class="tools-grid">
         <article class="tool-card reveal">
           <div class="tc-head">
             <span class="tc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"/><path d="m16 15 3 3 3-3" opacity=".9"/></svg></span>
-            <div><small>Düzenle</small><h3>Sayfa düzenleme</h3></div>
+            <div><small>Organise</small><h3>Page management</h3></div>
           </div>
           <ul class="tool-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> PDF Birleştir</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> PDF Böl</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Sayfaları Döndür</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Sayfa Sil</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Sayfaları Sırala</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Merge PDF</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Split Document</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Rotate Pages</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Remove Pages</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Reorder Pages</li>
           </ul>
-          <p class="tool-note">Birden fazla PDF'yi seçtiğiniz sırayla birleştirin; her sayfayı ayrı bir dosyaya bölün veya istediğiniz sayfa düzenini oluşturun.</p>
+          <p class="tool-note">Merge multiple PDFs in the order you choose. Split a document into one PDF per page or pick the pages you want. Split outputs keep links and annotations where possible and are saved to Documents/Morpha/Bölünen.</p>
         </article>
         <article class="tool-card reveal">
           <div class="tc-head">
             <span class="tc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6V4h14v2M12 4v16M9 20h6"/></svg></span>
-            <div><small>İçerik</small><h3>Filigran ve numaralandırma</h3></div>
+            <div><small>Content</small><h3>Watermarks and numbering</h3></div>
           </div>
           <ul class="tool-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Filigran Ekle</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Sayfa Numarası</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Yer İmleri</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Yazdırma ve Paylaşım</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Add Watermark</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Page Numbers</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Bookmarks</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Print and Share</li>
           </ul>
-          <p class="tool-note">Tüm sayfalara çapraz metin filigranı ekleyin, otomatik sayfa numarası koyun; sistem yazdırma ekranını açın veya belgeyi başka uygulamalarda paylaşın.</p>
+          <p class="tool-note">Add diagonal text watermarks to every page, apply automatic page numbering, open the system print dialog or share documents with other apps.</p>
         </article>
         <article class="tool-card reveal">
           <div class="tc-head">
             <span class="tc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg></span>
-            <div><small>Dönüştür</small><h3>Dönüştürme ve sıkıştırma</h3></div>
+            <div><small>Convert</small><h3>Conversion and compression</h3></div>
           </div>
           <ul class="tool-list">
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> PDF → Word, Excel, CSV</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> PDF → HTML, TXT, JPG, PNG</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Word, metin, görsel → PDF</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Fotoğraf Küçült</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Word, text, images → PDF</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Compress Photos</li>
           </ul>
-          <p class="tool-note">Dönüştürme Office belgelerinde biçimi sadeleştirir. Word dönüşümleri <code>.docx</code> için desteklenir; PDF'den Word'e aktarım metin tabanlı PDF'lerde çalışır.</p>
+          <p class="tool-note">Office conversion simplifies formatting. PDF to Word works on text-based PDFs; scanned pages need OCR first. Word conversion supports <code>.docx</code>.</p>
         </article>
         <article class="tool-card highlight reveal">
           <div class="tc-head">
             <span class="tc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><rect x="8" y="8" width="8" height="8" rx="1.5"/></svg></span>
-            <div><small>Belge Tara</small><h3>OCR ile metne dönüştürün</h3></div>
+            <div><small>Scan Document</small><h3>Turn pages into editable text</h3></div>
           </div>
           <ul class="tool-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Kamerayla otomatik belge tarama</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Galeriden çoklu sayfa ekleme</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> ML Kit ile metin tanıma</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> PDF, DOCX, XLSX veya TXT kaydetme</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Automatic camera document scanning</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Pick PDFs and photos from your device</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> ML Kit text recognition with column layout</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Edit text and save as PDF, DOCX, XLSX or TXT</li>
           </ul>
-          <p class="tool-note">Belge başına 30 sayfaya kadar tarayın. Metin otomatik düzeltmeyle iyileştirilir; bu adım internet bağlantısı kullanır.</p>
+          <p class="tool-note">Scan up to 30 pages per document. Two-column pages keep their reading order in Word, Excel, PDF and TXT output. Optional AI spelling correction sends text to Google AI; OCR recognition itself runs on-device.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- EKRANLAR -->
-  <section class="section screens-section" id="ekranlar" aria-labelledby="ekranlar-title">
+  <!-- SCREENSHOTS -->
+  <section class="section screens-section" id="screens" aria-labelledby="screens-title">
     <div class="container">
       <div class="section-head center reveal">
-        <span class="kicker">Ekranlar</span>
-        <h2 id="ekranlar-title">Gerçek uygulama, gerçek ekranlar</h2>
-        <p>Aşağıdaki görüntüler Morpha 1.1'ın gerçek ekranlarından alınmıştır. Belgeler tanıtım için hazırlanmış kurgusal örneklerdir.</p>
-        <span class="head-en"><span class="en-tag">EN</span> Real screenshots from Morpha 1.1 — home, folders, tools, convert, OCR and reader — with English descriptions for every screen.</span>
+        <span class="kicker">Screenshots</span>
+        <h2 id="screens-title">The real app, real screens</h2>
+        <p>These screenshots are captured from Morpha 1.2. Documents shown are fictional samples created for demonstration.</p>
       </div>
       <div class="shots">
         <figure class="shot reveal">
-          <div class="frame"><img src="img/ana-sayfa.png" width="1080" height="2400" loading="lazy" alt="Morpha Ana Sayfa ekranı: arama kutusu, belge biçimleri ve son açılan belgeler"></div>
-          <figcaption><b><span class="num">01</span> Ana Sayfa</b><span class="cap-tr">Son açılan belgeler, tüm belgelerde arama ve hızlı belge biçimleri.</span><span class="cap-en"><span class="en-tag">EN</span> Home — Recent documents, full-library search and quick format shortcuts in a clean book-library view.</span></figcaption>
+          <div class="frame"><img src="img/ana-sayfa.png" width="1080" height="2400" loading="lazy" alt="Morpha home screen with search box, PDF, Word, PowerPoint and TXT shortcuts and recent documents"></div>
+          <figcaption><b><span class="num">01</span> Home</b><span>Recent documents, library-wide search and quick format shortcuts in a clean book-library view.</span></figcaption>
         </figure>
         <figure class="shot reveal">
-          <div class="frame"><img src="img/klasorler.png" width="1080" height="2400" loading="lazy" alt="Morpha Klasörler ekranı: PDF kartları ızgara görünümünde"></div>
-          <figcaption><b><span class="num">02</span> Klasörler</b><span class="cap-tr">Cihazdaki tüm PDF'ler kapak görselleriyle; ızgara ve liste görünümü.</span><span class="cap-en"><span class="en-tag">EN</span> Folders &amp; Library — Every PDF on the device with cover thumbnails, grid and list views, and multi-select actions.</span></figcaption>
+          <div class="frame"><img src="img/klasorler.png" width="1080" height="2400" loading="lazy" alt="Morpha Folders screen with document format filter chips and a grid of document cover thumbnails"></div>
+          <figcaption><b><span class="num">02</span> Folders &amp; Library</b><span>All selected document types on your device with cover thumbnails, format filters, grid and list views, and multi-select actions.</span></figcaption>
         </figure>
         <figure class="shot reveal">
-          <div class="frame"><img src="img/araclar.png" width="1080" height="2400" loading="lazy" alt="Morpha Araçlar ekranı: Belge Tara, PDF Birleştir, PDF Böl, Sayfaları Döndür"></div>
-          <figcaption><b><span class="num">03</span> Araçlar</b><span class="cap-tr">Düzenleme, içerik ve dönüştürme araçları tek listede.</span><span class="cap-en"><span class="en-tag">EN</span> Tools — Editing, content and conversion tools in one simple list.</span></figcaption>
+          <div class="frame"><img src="img/okuyucu.png" width="1080" height="2400" loading="lazy" alt="Morpha reader showing page 1 of 3 of a PDF document with a title bar and search button"></div>
+          <figcaption><b><span class="num">03</span> Reader</b><span>Focused page view with page indicator, document header, quick search, zoom and reading themes.</span></figcaption>
         </figure>
         <figure class="shot reveal">
-          <div class="frame"><img src="img/donustur.png" width="1080" height="2400" loading="lazy" alt="Morpha Dönüştür ekranı: PDF'yi Word, Excel, CSV, düz metin, web sayfası, JPG ve PNG'ye dönüştürme seçenekleri"></div>
-          <figcaption><b><span class="num">04</span> Dönüştür</b><span class="cap-tr">PDF'yi Word, Excel, CSV, HTML, metin veya görsele dönüştürün.</span><span class="cap-en"><span class="en-tag">EN</span> Convert — Turn PDFs into Word, Excel, CSV, HTML, plain text or images.</span></figcaption>
+          <div class="frame"><img src="img/araclar.png" width="1080" height="2400" loading="lazy" alt="Morpha Tools screen with Saved Files button, Scan Document OCR card, Merge PDF and Split Document tools"></div>
+          <figcaption><b><span class="num">04</span> Tools</b><span>Saved Files shortcut, OCR scanner and editing, content and conversion tools in one simple list.</span></figcaption>
         </figure>
         <figure class="shot reveal">
-          <div class="frame"><img src="img/belge-tara.png" width="1080" height="2400" loading="lazy" alt="Morpha Belge Tara (OCR) ekranı: Fotoğraf Çek ve Galeriden Seç seçenekleri"></div>
-          <figcaption><b><span class="num">05</span> Belge Tara (OCR)</b><span class="cap-tr">Kamerayla tarayın ya da galeriden seçin; PDF, Word, Excel veya TXT kaydedin.</span><span class="cap-en"><span class="en-tag">EN</span> Scan Document (OCR) — Scan with the camera or pick from the gallery and save as PDF, Word, Excel or TXT.</span></figcaption>
+          <div class="frame"><img src="img/donustur.png" width="1080" height="2400" loading="lazy" alt="Morpha Convert screen showing a selected PDF and format choices including Word, Excel, CSV, text, HTML, JPG and PNG"></div>
+          <figcaption><b><span class="num">05</span> Convert</b><span>Pick a PDF and choose an output format. Word, Excel, CSV, TXT, HTML and image conversion from one screen.</span></figcaption>
         </figure>
         <figure class="shot reveal">
-          <div class="frame"><img src="img/okuyucu.png" width="1080" height="2400" loading="lazy" alt="Morpha okuyucu ekranı: Proje Planı 2026 belgesinin kapak sayfası, üst çubukta belge adı ve arama simgesi, altta 1 / 3 sayfa göstergesi"></div>
-          <figcaption><b><span class="num">06</span> Okuyucu</b><span class="cap-tr">Sayfa görünümü, sayfa göstergesi (1 / 3), başlık çubuğu ve hızlı arama.</span><span class="cap-en"><span class="en-tag">EN</span> Reader — Focused book page view with page indicator (1 / 3), document header and quick search.</span></figcaption>
+          <div class="frame"><img src="img/belge-tara.png" width="1080" height="2400" loading="lazy" alt="Morpha Scan Document OCR screen with Scan Document, Pick Document and Saved Documents options"></div>
+          <figcaption><b><span class="num">06</span> Scan Document (OCR)</b><span>Scan with the camera or pick PDFs and photos from your device, then save the recognised text as PDF, Word, Excel or TXT.</span></figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="frame"><img src="img/belge-bol.png" width="1080" height="2400" loading="lazy" alt="Morpha Split Document screen with three page previews and options to split every page or select pages"></div>
+          <figcaption><b><span class="num">07</span> Split Document</b><span>Split every page into its own PDF or select specific pages, with page previews and a single save action.</span></figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="frame"><img src="img/belge-sec.png" width="1080" height="2400" loading="lazy" alt="Morpha in-app document picker with a search field and a list of PDF files with checkboxes"></div>
+          <figcaption><b><span class="num">08</span> Document Picker</b><span>Built-in picker for PDFs and images with filename search, type filters and multi-select for tools and OCR.</span></figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="frame"><img src="img/kaydedilenler.png" width="1080" height="2400" loading="lazy" alt="Morpha Saved Files screen showing recent PDF outputs grouped under Recent and PDF sections"></div>
+          <figcaption><b><span class="num">09</span> Saved Files</b><span>Recent outputs from splitting, conversion and OCR grouped by format, ready to open or remove from the list.</span></figcaption>
         </figure>
       </div>
-      <p class="shots-note">Ekran görüntüleri Android 17 (API 37) emülatöründe, uygulamanın 1.1 sürümünden alınmıştır.</p>
+      <p class="shots-note">Screenshots captured on an Android 17 (API 37) emulator using Morpha 1.2.</p>
     </div>
   </section>
 
-  <!-- İNDİR -->
-  <section class="section download-section" id="indir" aria-labelledby="indir-title">
+  <!-- DOWNLOAD -->
+  <section class="section download-section" id="download" aria-labelledby="download-title">
     <div class="container">
       <div class="download-card reveal">
         <div>
-          <span class="kicker">İndir</span>
-          <h2 id="indir-title">Morpha 1.1'ı hemen deneyin</h2>
-          <p class="dc-lede">APK'yı doğrudan telefonunuza indirin; Google Play hesabı ya da ek bir kurulum gerekmez.</p>
+          <span class="kicker">Download</span>
+          <h2 id="download-title">Try Morpha 1.2 today</h2>
+          <p class="dc-lede">Download the APK directly to your phone. No Google Play account or extra setup required.</p>
           <ul class="dc-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Android 8.0 (API 26) ve üzeri tüm telefon ve tabletler</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Türkçe arayüz, reklam ve uygulama içi satın alma yok</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> PDF okuma, düzenleme ve dönüştürme çevrimdışı çalışır</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Açık kaynak kod GitHub'da düzenli olarak güncellenir</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Android 8.0 (API 26) and newer phones and tablets</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Turkish-language interface, no ads and no in-app purchases</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> PDF reading, editing and conversion work offline</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Source code maintained on GitHub</li>
           </ul>
           <div class="dc-actions">
             <a class="btn btn-cream" href="https://github.com/ErenOncu0/Morpha-Site/releases/latest/download/app-debug.apk">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>
-              APK İndir
+              Download APK
             </a>
-            <a class="btn btn-outline-light" href="https://github.com/ErenOncu0/Morpha-Site/releases">Tüm sürümler</a>
+            <a class="btn btn-outline-light" href="https://github.com/ErenOncu0/Morpha-Site/releases">All releases</a>
           </div>
         </div>
         <div class="dl-box">
-          <img class="app-icon" src="img/logo.png" width="76" height="76" loading="lazy" alt="Morpha uygulama simgesi">
+          <img class="app-icon" src="img/logo.png" width="76" height="76" loading="lazy" alt="Morpha app icon">
           <h3>Morpha</h3>
-          <div class="ver">Sürüm 1.1 · versionCode 2 · Android 8.0+</div>
+          <div class="ver">Version 1.2 · versionCode 3 · Android 8.0+</div>
           <a class="btn btn-cream dl-btn" href="https://github.com/ErenOncu0/Morpha-Site/releases/latest/download/app-debug.apk">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>
-            app-debug.apk indir
+            Download app-debug.apk
           </a>
-          <div class="dl-meta"><span>≈ 74 MB</span><span>APK</span><span>Debug imzalı</span></div>
+          <div class="dl-meta"><span>≈ 74 MB</span><span>APK</span><span>Debug-signed</span></div>
           <details>
-            <summary>SHA-256 doğrulama kodu</summary>
-            <div class="sha">12CD0A4A6C1E577BE65AD8BC043BF65C1A3EE21AA808C38A4998F460B3327783</div>
+            <summary>SHA-256 checksum</summary>
+            <div class="sha">8852BBC4E7D01170CF98B6E55658ED5F55FBA23518E0AAA1BC3380CAE624230D</div>
           </details>
-          <a class="rel-link" href="https://github.com/ErenOncu0/Morpha-Site/releases/latest">Sürüm notları ve dosyalar →</a>
+          <a class="rel-link" href="https://github.com/ErenOncu0/Morpha-Site/releases/latest">Release notes and files →</a>
         </div>
       </div>
 
       <div class="steps">
         <div class="step reveal">
           <div class="step-n">1</div>
-          <h3>APK'yı indirin</h3>
-          <p>Yukarıdaki indirme düğmesiyle son sürümü doğrudan telefonunuza indirin.</p>
+          <h3>Download the APK</h3>
+          <p>Use the download button above to save the latest release directly to your phone.</p>
         </div>
         <div class="step reveal">
           <div class="step-n">2</div>
-          <h3>Kuruluma izin verin</h3>
-          <p>İndirilen dosyaya dokunun; istendiğinde tarayıcı için “bilinmeyen kaynaklardan yükleme” iznini açın.</p>
+          <h3>Allow installation</h3>
+          <p>Tap the downloaded file and, if prompted, allow your browser to install unknown apps.</p>
         </div>
         <div class="step reveal">
           <div class="step-n">3</div>
-          <h3>Açın ve başlayın</h3>
-          <p>Morpha'yı açıp Klasörler sekmesinden belgelerinizi bulun. İsterseniz dosya seçiciyle tek tek belge de açabilirsiniz.</p>
+          <h3>Open and start</h3>
+          <p>Open Morpha and browse your documents from the Folders tab, or open a single file with the system picker.</p>
         </div>
       </div>
       <div class="dl-notes">
-        <div class="note-box info"><strong>Dosya erişimi:</strong> Cihazdaki tüm PDF'leri listelemek için Morpha dosya erişimi izni ister. İzin vermezseniz belgelerinizi sistem dosya seçicisiyle açmaya devam edebilirsiniz.</div>
-        <div class="note-box"><strong>Geliştirici notu:</strong> Bu APK debug anahtarıyla imzalanmış bir geliştirme derlemesidir. Google Play'de yayımlamak için kendi imza anahtarınızla release derlemesi alın.</div>
+        <div class="note-box info"><strong>File access:</strong> Morpha asks for file access permission so it can list documents on your device. If you prefer not to grant it, you can still open documents one at a time with the system file picker.</div>
+        <div class="note-box"><strong>Developer note:</strong> This APK is a development build signed with the debug key. For Google Play distribution, build a release signed with your own key.</div>
       </div>
     </div>
   </section>
 
-  <!-- GELİŞTİRME -->
-  <section class="section dev-section" id="gelistirme" aria-labelledby="gelistirme-title">
+  <!-- DEVELOPMENT -->
+  <section class="section dev-section" id="development" aria-labelledby="development-title">
     <div class="container">
       <div class="section-head reveal">
-        <span class="kicker">Geliştirme</span>
-        <h2 id="gelistirme-title">Kaynaktan derleyin, katkı verin</h2>
-        <p>Morpha tek modüllü bir Android projesidir. Kaynak kodu GitHub'da tutulur; Android Studio ile açıp doğrudan derleyebilirsiniz.</p>
+        <span class="kicker">Development</span>
+        <h2 id="development-title">Build from source, contribute</h2>
+        <p>Morpha is a single-module Android project. The source code is kept on GitHub; open it in Android Studio or build it from the command line.</p>
       </div>
       <div class="dev-grid">
         <div class="reveal">
-          <div class="code-card" aria-label="Derleme komutları">
+          <div class="code-card" aria-label="Build commands">
             <div class="cc-head"><i></i><i></i><i></i><span>Terminal</span></div>
-            <pre><code><span class="c"># Depoyu klonlayın (özel depo için GitHub erişimi gerekir)</span>
+            <pre><code><span class="c"># Clone the repository (requires GitHub access for the private repo)</span>
 <span class="g">git</span> clone https://github.com/ErenOncu0/Morpha.git
 <span class="g">cd</span> Morpha
 
@@ -662,24 +670,24 @@
 <span class="c"># macOS / Linux</span>
 ./gradlew :app:assembleDebug
 
-<span class="c"># Birim testleri</span>
+<span class="c"># Unit tests</span>
 .\gradlew.bat :app:testDebugUnitTest</code></pre>
           </div>
-          <p class="dev-sub">Android Studio'da proje klasörünü açıp Gradle Sync çalıştırmak da yeterlidir. <code>local.properties</code> dosyasına kendi <code>sdk.dir</code> yolunuzu ekleyin; bu dosya sürüm kontrolüne dahil edilmez. Editör, Git ve GitHub erişimi Android Studio'nun yerleşik sürüm kontrolü üzerinden çalışır.</p>
+          <p class="dev-sub">Opening the project folder in Android Studio and running Gradle Sync also works. Add your own <code>sdk.dir</code> path to <code>local.properties</code>; this file is not versioned. Editor, Git and GitHub access work through Android Studio's built-in version control.</p>
         </div>
         <div class="reveal">
           <div class="spec-wrap">
             <table class="spec-table">
               <tbody>
-                <tr><th>Sürüm</th><td>1.1 (versionCode 2)</td></tr>
-                <tr><th>Paket adı</th><td><code>com.example.pdfreader</code></td></tr>
+                <tr><th>Version</th><td>1.2 (versionCode 3)</td></tr>
+                <tr><th>Package name</th><td><code>com.example.pdfreader</code></td></tr>
                 <tr><th>Platform</th><td>Android 8.0+ (minSdk 26) · targetSdk 37</td></tr>
-                <tr><th>Dil ve arayüz</th><td>Kotlin 2.2.10 · Jetpack Compose · Material 3</td></tr>
-                <tr><th>Derleme</th><td>Android Gradle Plugin 9.4.1 · Gradle 9.6.0 · JDK 25 toolchain</td></tr>
-                <tr><th>PDF motorları</th><td>Android PdfRenderer · PdfBox-Android 2.0.27.0</td></tr>
-                <tr><th>Belge tarama</th><td>ML Kit Text Recognition 16.0.1 · Document Scanner 16.0.0-beta1</td></tr>
-                <tr><th>Mimari</th><td>Tek modül (<code>app</code>) · <code>data</code>, <code>pdf</code>, <code>ui</code> katmanları · tek Activity ve Compose ekranları</td></tr>
-                <tr><th>Depolama</th><td>Storage Access Framework · kalıcı URI izinleri · SharedPreferences</td></tr>
+                <tr><th>Language and UI</th><td>Kotlin 2.2.10 · Jetpack Compose · Material 3</td></tr>
+                <tr><th>Build</th><td>Android Gradle Plugin 9.4.1 · Gradle 9.6.0 · JDK 25 toolchain</td></tr>
+                <tr><th>PDF engines</th><td>Android PdfRenderer · PdfBox-Android 2.0.27.0</td></tr>
+                <tr><th>Document scanning</th><td>ML Kit Text Recognition 16.0.1 · Document Scanner 16.0.0-beta1</td></tr>
+                <tr><th>Architecture</th><td>Single module (<code>app</code>) · <code>data</code>, <code>pdf</code>, <code>ui</code> layers · single Activity with Compose screens</td></tr>
+                <tr><th>Storage</th><td>Storage Access Framework · persistent URI permissions · SharedPreferences</td></tr>
               </tbody>
             </table>
           </div>
@@ -688,12 +696,12 @@
       <div class="github-band">
         <a class="gh-card reveal" href="https://github.com/ErenOncu0/Morpha" target="_blank" rel="noopener">
           <span class="gh-ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.12-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.14-.71.18-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.13 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.49 3.14-1.18 3.14-1.18.63 1.59.24 2.76.12 3.05.73.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.16.78 2.14 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></span>
-          <span><b>Kaynak kodu · ErenOncu0/Morpha</b><span>Android Studio projesi, Kotlin kaynakları ve geliştirme notları (özel depo)</span></span>
+          <span><b>Source code · ErenOncu0/Morpha</b><span>Android Studio project, Kotlin sources and development notes (private repository)</span></span>
           <span class="arrow" aria-hidden="true">→</span>
         </a>
         <a class="gh-card reveal" href="https://github.com/ErenOncu0/Morpha-Site" target="_blank" rel="noopener">
           <span class="gh-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span>
-          <span><b>Tanıtım sitesi ve sürümler · Morpha-Site</b><span>Bu sitenin kaynağı, GitHub Pages yapılandırması ve APK sürümleri (herkese açık)</span></span>
+          <span><b>Website and releases · Morpha-Site</b><span>Source of this site, GitHub Pages configuration and APK releases (public)</span></span>
           <span class="arrow" aria-hidden="true">→</span>
         </a>
       </div>
@@ -706,32 +714,32 @@
     <div class="footer-grid">
       <div class="footer-about">
         <div class="footer-brand"><img src="img/logo.png" width="38" height="38" loading="lazy" alt=""> Morpha</div>
-        <p>Okuma, düzenleme, dönüştürme ve belge taramayı tek uygulamada birleştiren bağımsız bir Android belge kütüphanesi.</p>
+        <p>An independent Android document library that brings reading, editing, conversion and document scanning together in one app.</p>
       </div>
       <div class="footer-col">
-        <h4>Ürün</h4>
-        <a href="#ozellikler">Özellikler</a>
-        <a href="#araclar">Araçlar</a>
-        <a href="#ekranlar">Ekranlar</a>
-        <a href="#indir">İndir ve kurulum</a>
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#tools">Tools</a>
+        <a href="#screens">Screenshots</a>
+        <a href="#download">Download and install</a>
       </div>
       <div class="footer-col">
-        <h4>Geliştirme</h4>
-        <a href="#gelistirme">Kaynaktan derleme</a>
-        <a href="https://github.com/ErenOncu0/Morpha" target="_blank" rel="noopener">Kaynak deposu</a>
-        <a href="https://github.com/ErenOncu0/Morpha-Site" target="_blank" rel="noopener">Site deposu</a>
-        <a href="https://github.com/ErenOncu0/Morpha-Site/releases" target="_blank" rel="noopener">Sürümler</a>
+        <h4>Development</h4>
+        <a href="#development">Build from source</a>
+        <a href="https://github.com/ErenOncu0/Morpha" target="_blank" rel="noopener">Source repository</a>
+        <a href="https://github.com/ErenOncu0/Morpha-Site" target="_blank" rel="noopener">Website repository</a>
+        <a href="https://github.com/ErenOncu0/Morpha-Site/releases" target="_blank" rel="noopener">Releases</a>
       </div>
       <div class="footer-col">
-        <h4>İndir</h4>
-        <a href="https://github.com/ErenOncu0/Morpha-Site/releases/latest/download/app-debug.apk">APK · Sürüm 1.1</a>
-        <a href="https://github.com/ErenOncu0/Morpha-Site/releases/latest">Sürüm notları</a>
-        <a href="https://github.com/ErenOncu0" target="_blank" rel="noopener">GitHub profili</a>
+        <h4>Download</h4>
+        <a href="https://github.com/ErenOncu0/Morpha-Site/releases/latest/download/app-debug.apk">APK · Version 1.2</a>
+        <a href="https://github.com/ErenOncu0/Morpha-Site/releases/latest">Release notes</a>
+        <a href="https://github.com/ErenOncu0" target="_blank" rel="noopener">GitHub profile</a>
       </div>
     </div>
     <div class="footer-bottom">
       <span>© 2026 Morpha · ErenOncu0</span>
-      <span>Android, Google LLC'nin ticari markasıdır.</span>
+      <span>Android is a trademark of Google LLC.</span>
     </div>
   </div>
 </footer>
@@ -745,11 +753,11 @@
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
 
-    function closeMenu() { nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.setAttribute('aria-label', 'Menüyü aç'); }
+    function closeMenu() { nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.setAttribute('aria-label', 'Open menu'); }
     menuBtn.addEventListener('click', function () {
       var open = nav.classList.toggle('open');
       menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      menuBtn.setAttribute('aria-label', open ? 'Menüyü kapat' : 'Menüyü aç');
+      menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     });
     nav.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', closeMenu); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
